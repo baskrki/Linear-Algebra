@@ -99,7 +99,7 @@
     Let $v_k = b_1 v_1 + \cdots + b_{k-1} v_{k-1}$, then any element of $\Span(v_1,\ldots,v_m)$ can be represented as
     \begin{align*}
         \sum_{i=1}^{m} a_i v_i &= \sum_{i=1}^{k-1} a_iv_i + a_k v_k + \sum_{i=k+1}^{m} a_i v_i \\
-        &= \sum_{i=1}^{k-1} a_iv_i + a_k(b_1v_1 + \cdots + b_nv_n) + \sum_{i=k+1}^{m} a_i v_i \\
+        &= \sum_{i=1}^{k-1} a_iv_i + a_k(b_1v_1 + \cdots + b_{k-1}v_{k-1}) + \sum_{i=k+1}^{m} a_i v_i \\
         &= \sum_{i=1}^{k-1} (a_i + a_k b_i) v_i + \sum_{i=k+1}^{m} a_i v_i
     \end{align*}
     which is an element of $\Span(v_1,\ldots,v_{k-1},v_{k+1},\ldots,v_m)$.
