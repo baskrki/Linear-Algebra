@@ -16,8 +16,10 @@
     \label{def: Span}
     The \defn{span} of a list of vectors $v_1,\ldots,v_n$ is the collection of all the linear combinations of the list of vectors i.e 
     \[ \Span(v_1,\ldots,v_n) = \set{a_1v_1 + \cdots + a_n v_n \mid a_1,\ldots,a_n \in \FF} \]
-    The span of the empty set $\set{}$ is taken to be ${0}$.
 \end{definition}
+\begin{remark}
+    The span of the empty set $\set{}$ is taken to be ${0}$.
+\end{remark}
 
 \begin{theorem}
     \label{thm: Span is the smallest containing subspace}
@@ -35,5 +37,52 @@
     conclude that $\Span(v_1,\ldots,v_n) \subseteq U$.
 \end{proof}
 
+\begin{definition}
+    \label{def: finite and infinite-dimensional}
+    A vector space $V$ is called \defn{finite-dimensional} if there exists $v_1,\ldots,v_n \in V$ such that
+    \[ \Span(v_1,\ldots,v_n)=V \]
+    Otherwise, it is known as \emph{infinite-dimensional}.
+\end{definition}
 
+\begin{definition}
+    \label{def: polynomial}
+    A function $p : \FF \to \FF$ is called a polynomial with coefficients in $\FF$ is there exist
+    $a_0,\ldots,a_m \in \FF$ such that
+    \[ p(z) = a_0 + a_1 z + \cdots + a_m z^m \]
+    for all $z \in \FF$.
+\end{definition}
 
+\begin{notation}
+    $\PP(\FF)$ is the set of polynomials with coefficients in $\FF$.
+\end{notation}
+
+\begin{definition}
+    \label{def: degree of a polynomial}
+    A polynomial $p \in \PP(\FF)$ is said to have a \defn{degree} $m$ (denoted as $\deg p $), if there exists $a_0,\ldots,a_m \in \FF$, $a_m \neq 0$ such that
+    \[ p(z) = a_0 + a_1 z + \ldots + a_m z^m \]
+    The polynomial $p \equiv 0$ is said to have degree $- \infty$.
+\end{definition}
+
+\begin{notation}
+    $\PP_m(\FF)$ denotes the set of polynomials with coefficients in $\FF$ with degree at most $m$.
+\end{notation}
+
+\begin{definition}
+    \label{def: linearly independence and dependence}
+    A list of vectors $v_1, \ldots, v_n \in V$ is called \defn{linearly independent} 
+    if the only choice of $a_1, \ldots, a_n \in \FF$ that makes
+    \[ a_1v_1 + \ldots + a_n v_n = 0  \] 
+    is $a_1 = a_2 = \cdots = a_n = 0 $. Otherwise, it is known as \emph{linearly dependent}.
+\end{definition}
+
+\begin{remark}
+    The empty set is taken to be linearly independent.
+\end{remark}
+
+\begin{theorem}
+    \label{thm: linear dependence lemma}
+\end{theorem}
+
+\begin{theorem}
+    \label{thm: independent list <= span}
+\end{theorem}
