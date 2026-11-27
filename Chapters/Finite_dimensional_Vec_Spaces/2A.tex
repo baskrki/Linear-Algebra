@@ -1,1 +1,37 @@
 \section{Finite Dimensional Vector Spaces}
+
+\begin{definition}
+    \label{def: linear combination}
+    The \defn{linear combination} of a list of vectors $v_1,\ldots,v_n \in V$ is a new vector of the form 
+    \[ a_1 v_1 + \ldots + a_n v_n \]
+    where $a_1, \ldots, a_n \in \FF$.
+\end{definition}
+
+\begin{example}
+    The vector $(17,-4,2) \in \FF^3 $ is a linear combination of $(2,1,-3)$ and $(1,-2,4)$ because
+    \[ (17,-4,2) = 6(2,1,-3)+5(1,-2,4) \] 
+\end{example}
+
+\begin{definition}
+    \label{def: Span}
+    The \defn{span} of a list of vectors $v_1,\ldots,v_n$ is the collection of all the linear combinations of the list of vectors i.e 
+    \[ \Span(v_1,\ldots,v_n) = \set{a_1v_1 + \cdots + a_n v_n \mid a_1,\ldots,a_n \in \FF} \]
+    The span of the empty set $\set{}$ is taken to be ${0}$.
+\end{definition}
+
+\begin{theorem}
+    \label{thm: Span is the smallest containing subspace}
+    The span of a list of vectors in $V$ is the smallest subspace of $V$ that containing all the vectors in the list.
+\end{theorem}
+
+\begin{proof}
+    Let $v_1,v_2,\ldots,v_n$ be a list of vectors in $V$. It is easy to prove that $\Span(v_1,\ldots,v_n)$ is subspace of $V$.
+    We wish to prove that if $v_1,\ldots,v_n$ is a list of vector such that $v_i \in U$ for some subspace $U$.
+    Then, $\Span(v_1,\ldots,v_n) \subseteq U$.    
+
+    Notice that $a v_i \in U$ for any $a\in \FF$, which implies that 
+    \[ a_1v_1 + \cdots + a_n v_n \in U \]
+    for $a_1,\ldots,a_n \in \FF$. Since $a_1v_1 + \cdots + a_n v_n$ is a element of the $\Span(v_1,\ldots,v_n)$ we can
+    conclude that $\Span(v_1,\ldots,v_n) \subseteq U$.
+\end{proof}
+
