@@ -82,7 +82,7 @@
     The empty set is taken to be linearly independent.
 \end{remark}
 
-\begin{lemma}[linear dependence lemma]
+\begin{lemma}[Linear dependence lemma]
     \label{lem: linear dependence lemma}
     Suppose $v_1,v_2,\ldots,v_n$ is a linearly dependent list in $V$. Then, there exists $k \in \set{1,2,\ldots,m}$ such that
     \[ v_k \in \Span(v_1,\ldots,v_{k-1}) \]
@@ -90,7 +90,26 @@
 \end{lemma}
 
 \begin{proof}
+    Since the list of vectors are linearly dependent, there exists $a_1,\ldots,a_m$, not all zero, such that 
+    \[ a_1v_1 + \cdots + a_m v_m = 0 \]
+    Take the largest $k \in \set{1,\ldots,m}$ such that $a_k \neq 0$. Thus,
+    \[ v_k = -\frac{a_1}{a_k} v_1 - \frac{a_2}{v_k} v_2 - \cdots - \frac{a_{k-1}}{a_k} v_{k-1}  \]
+    Thus, $v_k \in \Span(v_1,\ldots,v_{k-1})$.
     
+    Let $v_k = b_1 v_1 + \cdots + b_{k-1} v_{k-1}$, then any element of $\Span(v_1,\ldots,v_m)$ can be represented as
+    \begin{align*}
+        \sum_{i=1}^{m} a_i v_i &= \sum_{i=1}^{k-1} a_iv_i + a_k v_k + \sum_{i=k+1}^{m} a_i v_i \\
+        &= \sum_{i=1}^{k-1} a_iv_i + a_k(b_1v_1 + \cdots + b_nv_n) + \sum_{i=k+1}^{m} a_i v_i \\
+        &= \sum_{i=1}^{k-1} (a_i + a_k b_i) v_i + \sum_{i=k+1}^{m} a_i v_i
+    \end{align*}
+    which is an element of $\Span(v_1,\ldots,v_{k-1},v_{k+1},\ldots,v_m)$.
+
+    Take any element from the $\Span(v_1,\ldots,v_{k-1},v_{k+1},\ldots,v_m)$, then we can represent as,
+    \begin{align*}
+        \sum_{\substack{i=1 \\ i \neq k}}^{m} a_i v_i &= \sum_{i=1}^{k-1} (a_i + b_i ) v_i - \sum_{i=1}^{k-1} b_i v_i + \sum_{i=k+1}^{m} a_i v_i \\
+        &= \sum_{i=1}^{k-1} (a_i + b_i ) v_i - v_k + \sum_{i=k+1}^{m} a_i v_i
+    \end{align*}
+   which is an element of $\Span(v_1,\ldots,v_m)$.
 \end{proof}
 
 \begin{theorem}
