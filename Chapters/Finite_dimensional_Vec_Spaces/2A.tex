@@ -3,7 +3,7 @@
 \begin{definition}
     \label{def: linear combination}
     The \defn{linear combination} of a list of vectors $v_1,\ldots,v_n \in V$ is a new vector of the form 
-    \[ a_1 v_1 + \ldots + a_n v_n \]
+    \[ a_1 v_1 + \cdots + a_n v_n \]
     where $a_1, \ldots, a_n \in \FF$.
 \end{definition}
 
@@ -14,7 +14,7 @@
 
 \begin{definition}
     \label{def: Span}
-    The \defn{span} of a list of vectors $v_1,\ldots,v_n$ is the collection of all the linear combinations of the list of vectors i.e 
+    The \defn{span} of a list of vector $v_1,\ldots,v_n$ is the collection of all the linear combinations of the list of vectors i.e 
     \[ \Span(v_1,\ldots,v_n) = \set{a_1v_1 + \cdots + a_n v_n \mid a_1,\ldots,a_n \in \FF} \]
 \end{definition}
 \begin{remark}
@@ -23,7 +23,7 @@
 
 \begin{theorem}
     \label{thm: Span is the smallest containing subspace}
-    The span of a list of vectors in $V$ is the smallest subspace of $V$ that containing all the vectors in the list.
+    The span of a list of vectors in $V$ is the smallest subspace of $V$ containing all the vectors in the list.
 \end{theorem}
 
 \begin{proof}
@@ -46,7 +46,7 @@
 
 \begin{definition}
     \label{def: polynomial}
-    A function $p : \FF \to \FF$ is called a polynomial with coefficients in $\FF$ is there exist
+    A function $p : \FF \to \FF$ is called a polynomial with coefficients in $\FF$ if there exist
     $a_0,\ldots,a_m \in \FF$ such that
     \[ p(z) = a_0 + a_1 z + \cdots + a_m z^m \]
     for all $z \in \FF$.
@@ -59,9 +59,12 @@
 \begin{definition}
     \label{def: degree of a polynomial}
     A polynomial $p \in \PP(\FF)$ is said to have a \defn{degree} $m$ (denoted as $\deg p $), if there exists $a_0,\ldots,a_m \in \FF$, $a_m \neq 0$ such that
-    \[ p(z) = a_0 + a_1 z + \ldots + a_m z^m \]
-    The polynomial $p \equiv 0$ is said to have degree $- \infty$.
+    \[ p(z) = a_0 + a_1 z + \cdots + a_m z^m \]
 \end{definition}
+
+\begin{remark}
+    The polynomial $p \equiv 0$ is said to have degree $- \infty$.    
+\end{remark}
 
 \begin{notation}
     $\PP_m(\FF)$ denotes the set of polynomials with coefficients in $\FF$ with degree at most $m$.
@@ -71,7 +74,7 @@
     \label{def: linearly independence and dependence}
     A list of vectors $v_1, \ldots, v_n \in V$ is called \defn{linearly independent} 
     if the only choice of $a_1, \ldots, a_n \in \FF$ that makes
-    \[ a_1v_1 + \ldots + a_n v_n = 0  \] 
+    \[ a_1v_1 + \cdots + a_n v_n = 0  \] 
     is $a_1 = a_2 = \cdots = a_n = 0 $. Otherwise, it is known as \emph{linearly dependent}.
 \end{definition}
 
