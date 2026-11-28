@@ -145,5 +145,5 @@
 
     If the subspace $U=\set{0}$ then it is finite-dimensional and we are done. If $U \neq \set{0}$ then take a non-zero $u_1 \in U$. If $U = \Span(u_1)$ then we are done, but if $U \neq \Span(u_1)$ then take $u_2 \in U$ such that $u_2 \notin \Span(u_1)$. If $U = \Span(u_1,u_2)$ then we are done again but if not then take $u_3 \notin \Span(u_1,u_2)$. 
 
-    At any such step \textbf{k}, if $U=\Span(u_1,\ldots,u_{k-1})$ then we are done but if not then take $u_{k} \notin \Span(u_1,\ldots,u_{k-1})$. This process has to terminate at some point because we are creating independent list of vectors in each new step which is bounded by the length of the span of $V$. Thus , $U = \Span(u_1,\ldots,u_\ell)$ for some $\ell$. 
+    At any such step \textbf{k}, if $U=\Span(u_1,\ldots,u_{k-1})$ then we are done but if not then take $u_{k} \notin \Span(u_1,\ldots,u_{k-1})$. This process has to terminate at some point because we are creating independent list of vectors in each new step which is bounded by the length of the span of $V$ (via \cref{thm: independent list <= span}). Thus, $U = \Span(u_1,\ldots,u_\ell)$ for some $\ell$. 
 \end{proof}
