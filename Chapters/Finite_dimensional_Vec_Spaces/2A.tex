@@ -18,7 +18,7 @@
     \[ \Span(v_1,\ldots,v_n) = \set{a_1v_1 + \cdots + a_n v_n \mid a_1,\ldots,a_n \in \FF} \]
 \end{definition}
 \begin{remark}
-    The span of the empty set $\set{}$ is taken to be ${0}$.
+    The span of the empty set $\emptyset$ is taken to be ${0}$.
 \end{remark}
 
 \begin{theorem}
@@ -118,5 +118,32 @@
 \end{theorem}
 
 \begin{proof}
-    
+    Suppose on the contrary that $n > m$ for some linearly independent list $u_1,\ldots,u_n$. We then perform the following algorithm:
+
+    \textbf{Step: 1} Take the the spanning list of vectors $w_1,\ldots,w_m$ and then attach the first vector of the linearly independent list at the beginning.
+    \[ B_1 : u_1,w_1,\ldots,w_m \]
+    This new list of vectors are linearly dependent as $u_1 \neq 0$ and can be expressed as the linear combination of $w_1,\ldots,w_m$.
+    Thus, invoking \cref{lem: linear dependence lemma} tells us that one of the vectors from the list  $B_1$ can be removed without disrupting the span. The vector clearly cannot be $u_1$ as $u_1 \notin \Span(\emptyset)=\set{0}$, which implies that the vector must be one of the $w$'s. Thus, the new list of vectors is going to be
+    \[ B_1' : u_1,w_1,\ldots,w_{i-1},w_{i+1},\ldots,w_m \]
+
+    \textbf{Step: k} Take the previously generated list of vectors $B_{k-1}'$ and attach the $u_k$ right after $u_1,\ldots,u_{k-1}$.
+    \[ B_k : u_1,\ldots,u_k, w_p,\ldots,w_q \]
+    This new list of vectors is linearly dependent as $u_k$ can be expressed as the linear combinations of the vectors in the list $B_{k-1}'$. Thus, applying \cref{lem: linear dependence lemma} we can knock out of the $w$'s as the list $u_1,\ldots,u_k$ is linearly independent. Therefore we obtain a new list of vectors $B_k'$.
+
+    After $m$ steps, we have completely replaced all the $w$'s in the list and therefore we have
+    \[ V = \Span(u_1,\ldots,u_m) \]
+    Thus, $u_{m+1} \in \Span(u_1,\ldots,u_m)$ which contradicts the condition that $u_1,\ldots,u_{m+1}$ is a linearly independent list. Thus, $n \le m$.
+\end{proof}
+
+\begin{theorem}
+    \label{thm: finite-dimensional vector spaces have finite-dimensional subspaces}
+    Let $V$ be a finite-dimensional vector space and $U$ be a subspace of $V$ then $U$ is finite-dimensional.
+\end{theorem}
+
+\begin{proof} 
+    We are going to use the fact that if $u_1,\ldots,u_k$ are linearly independent then $u_1,\ldots,u_k,u_{k+1}$ is also linearly independent, where $u_{k+1} \notin \Span(u_1,\ldots,u_k)$.
+
+    If the subspace $U=\set{0}$ then it is finite-dimensional and we are done. If $U \neq \set{0}$ then take a non-zero $u_1 \in U$. If $U = \Span(u_1)$ then we are done, but if $U \neq \Span(u_1)$ then take $u_2 \in U$ such that $u_2 \notin \Span(u_1)$. If $U = \Span(u_1,u_2)$ then we are done again but if not then take $u_3 \notin \Span(u_1,u_2)$. 
+
+    At any such step \textbf{k}, if $U=\Span(u_1,\ldots,u_{k-1})$ then we are done but if not then take $u_{k} \notin \Span(u_1,\ldots,u_{k-1})$. This process has to terminate at some point because we are creating independent list of vectors in each new step which is bounded by the length of the span of $V$. Thus , $U = \Span(u_1,\ldots,u_\ell)$ for some $\ell$. 
 \end{proof}
