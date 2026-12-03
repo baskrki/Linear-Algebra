@@ -43,6 +43,17 @@
 }
 \makeatother
 
+\makeatletter
+\newenvironment{solution}[1][\color{red}Solution]{\par
+  \pushQED{\qed}%
+  \normalfont \topsep=3pt plus 1pt minus 1pt\relax
+  \trivlist
+  \item[\hskip\labelsep\itshape #1\@addpunct{.}]\ignorespaces
+}{%
+  \popQED\endtrivlist\@endpefalse
+}
+\makeatother
+
 %% ---- Writing aids ----------------------------------------------------
 \newcommand{\defn}[1]{\textcolor{accent}{\textit{#1}}}      % term being defined
 \renewcommand*{\marginfont}{\normalfont\footnotesize\color{quiet}}
