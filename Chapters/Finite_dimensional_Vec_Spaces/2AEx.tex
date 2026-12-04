@@ -10,3 +10,46 @@
     the list of vectors $\mathbf{u},\mathbf{v},\mathbf{u}+\mathbf{v},\mathbf{u}-\mathbf{v}$ also spans $W$.
 \end{solution}
 
+\begin{exercise}
+    Prove or give a counterexample: If $v_1,v_2,v_3,v_4$ is spans $V$, then the list
+    $v_1-v_2,v_2-v_3, v_3-v_4, v_4$
+    also spans $V$.
+\end{exercise}
+
+\begin{solution}
+    If $v_1,v_2,v_3,v_4$ spans $V$ then every element of $V$ can be expressed as,
+    \[ a_1v_1 + b_1v_2 + c_1v_3 + d_1 v_4 \]
+    Notice that,
+    \begin{align*}
+        a(v_1 - v_2) + b(v_2-v_3) + c(v_3-v_4) + dv_4 &= av_1 +(b-a)v_2 + (c-b)v_3 + (d-c)v_4
+    \end{align*}
+    for any scalar $a,b,c,d \in \FF$. Thus by choosing 
+    \[ a=a_1, b=a_1+b_1, c=a_1+b_1+c_1, d=a_1+b_1+c_1+d_1 \] 
+    we can see that it spans $V$.
+\end{solution}
+
+\begin{exercise}
+    Suppose $v_1,\ldots,v_m$ is a list of vectors in $V$. For $k \in \set{1,\ldots,m}$, let 
+    \[ w_k = v_1+\ldots+v_k \]
+    Show that $\Span(v_1,\ldots,v_m) = \Span(w_1,\ldots,w_m)$. 
+\end{exercise}
+
+\begin{solution}
+    We do this by showing that,
+    \[\Span(v_1,\ldots,v_m) \subseteq \Span(w_1,\ldots,w_m) \text{ and } \Span(v_1,\ldots,v_m) \supseteq \Span(w_1,\ldots,w_m) \] 
+
+    Choose a element from $\Span(v_1,\ldots,v_m)$. Let 
+    \[ v = k_1 v_1 + \ldots + k_m v_m \in \Span(v_1,\ldots,v_m) \]
+    Set $k_{1}=\sum_{i=1}^m a_1$ for some scalars $a_i \in \FF$ and define $k_i = k_{i-1} - a_{i-1}$ for $2 \le k \le m$. Then, the vector $v$ is an element of  $\Span(w_1,\ldots,w_m)$. 
+
+    Now choose an element from $\Span(w_1,\ldots,w_m)$. Let 
+    \begin{align*}
+        v &= k_1 w_1 + \cdots + k_m w_m \\
+        &= \sum_{j \ge 1} \sum_{i \ge j} k_iv_j \in \Span(v_1,\ldots,v_m).
+    \end{align*}
+\end{solution}
+
+\begin{exercise}
+    
+\end{exercise}
+
