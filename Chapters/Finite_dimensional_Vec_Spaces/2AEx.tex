@@ -40,13 +40,25 @@
 
     Choose a element from $\Span(v_1,\ldots,v_m)$. Let 
     \[ v = k_1 v_1 + \ldots + k_m v_m \in \Span(v_1,\ldots,v_m) \]
-    Set $k_{1}=\sum_{i=1}^m a_1$ for some scalars $a_i \in \FF$ and define $k_i = k_{i-1} - a_{i-1}$ for $2 \le k \le m$. Then, the vector $v$ is an element of  $\Span(w_1,\ldots,w_m)$. 
+    Set $k_{1}=\sum_{i=1}^m a_i$ for some scalars $a_i \in \FF$ and define $k_i = k_{i-1} - a_{i-1}$ for $2 \le i \le m$. Then, the vector $v$ is an element of  $\Span(w_1,\ldots,w_m)$. 
 
     Now choose an element from $\Span(w_1,\ldots,w_m)$. Let 
     \begin{align*}
         v &= k_1 w_1 + \cdots + k_m w_m \\
         &= \sum_{j \ge 1} \sum_{i \ge j} k_iv_j \in \Span(v_1,\ldots,v_m).
     \end{align*}
+\end{solution}
+
+\begin{exercise}
+    Find a number $t$ such that
+    \[ (3,1,4),(2,-3,5),(5,9,t) \]
+    is not linearly independent in $\RR^3$.
+\end{exercise}
+
+\begin{solution}
+    If we can express $(5,9,t)$ as linear combination of $(3,1,4)$ and $(2,-3,5)$ we should be done. Let $a,b \in \FF$ such that 
+    \[ a(3,1,4) + b(2,-3,5) = (5,9,t) \]
+    Therefore, we need to find $a,b \in \FF$ such that $3a+2b = 5, a-3b=9$. Solving this gives us $a=3,b=-2$ which implies $t=4a+5b=2$.
 \end{solution}
 
 \begin{exercise}
