@@ -1,4 +1,4 @@
-\subsection{Exercise}
+\subsection{Exercises}
 
 \begin{exercise}
     Find four distinct vectors in $\FF^3$ whose span equals
@@ -6,7 +6,7 @@
 \end{exercise}
 
 \begin{solution}
-    Let $W=\set{(x,y,z) \in \FF^3 \mid x+y+z=0}$. Since the vectors $\mathbf{u}=(1,0,-1)$ and $\mathbf{v}=(0,1,-1)$ spans $W$, 
+    Let $W=\set{(x,y,z) \in \FF^3 \mid x+y+z=0}$. Since the vectors $\mathbf{u}=(1,0,-1)$ and $\mathbf{v}=(0,1,-1)$ span $W$, 
     the list of vectors $\mathbf{u},\mathbf{v},\mathbf{u}+\mathbf{v},\mathbf{u}-\mathbf{v}$ also spans $W$.
 \end{solution}
 
@@ -23,9 +23,9 @@
     \begin{align*}
         a(v_1 - v_2) + b(v_2-v_3) + c(v_3-v_4) + dv_4 &= av_1 +(b-a)v_2 + (c-b)v_3 + (d-c)v_4
     \end{align*}
-    for any scalar $a,b,c,d \in \FF$. Thus by choosing 
+    for any scalars $a,b,c,d \in \FF$. Thus by choosing 
     \[ a=a_1, b=a_1+b_1, c=a_1+b_1+c_1, d=a_1+b_1+c_1+d_1 \] 
-    we can see that it spans $V$.
+    we can see that thr new list spans $V$.
 \end{solution}
 
 \begin{exercise}
@@ -38,9 +38,9 @@
     We do this by showing that,
     \[\Span(v_1,\ldots,v_m) \subseteq \Span(w_1,\ldots,w_m) \text{ and } \Span(v_1,\ldots,v_m) \supseteq \Span(w_1,\ldots,w_m) \] 
 
-    Choose a element from $\Span(v_1,\ldots,v_m)$. Let 
+    Choose an element from $\Span(v_1,\ldots,v_m)$. Let 
     \[ v = k_1 v_1 + \ldots + k_m v_m \in \Span(v_1,\ldots,v_m) \]
-    Set $k_{1}=\sum_{i=1}^m a_i$ for some scalars $a_i \in \FF$ and define $k_i = k_{i-1} - a_{i-1}$ for $2 \le i \le m$. Then, the vector $v$ is an element of  $\Span(w_1,\ldots,w_m)$. 
+    Set $a_{m}=k_m$ and define $a_i = k_{i} - k_{i+1}$ for $i < m$. Then, the vector $v$ is an element of  $\Span(w_1,\ldots,w_m)$. 
 
     Now choose an element from $\Span(w_1,\ldots,w_m)$. Let 
     \begin{align*}
@@ -56,9 +56,9 @@
 \end{exercise}
 
 \begin{solution}
-    If we can express $(5,9,t)$ as linear combination of $(3,1,4)$ and $(2,-3,5)$ we should be done. Let $a,b \in \FF$ such that 
+    If we can express $(5,9,t)$ as a linear combination of $(3,1,4)$ and $(2,-3,5)$ we are done. Let $a,b \in \FF$ such that 
     \[ a(3,1,4) + b(2,-3,5) = (5,9,t) \]
-    Therefore, we need to find $a,b \in \FF$ such that $3a+2b = 5, a-3b=9$. Solving this gives us $a=3,b=-2$ which implies $t=4a+5b=2$.
+    Therefore, we need to find $a,b \in \FF$ such that $3a+2b = 5, a-3b=9$. Solving these gives us $a=3,b=-2$ which implies $t=4a+5b=2$.
 \end{solution}
 
 \begin{exercise}
@@ -66,7 +66,7 @@
 \end{exercise}
 
 \begin{solution}
-    If the list $(2,3,1),(1,-1,2),(7,3,c)$ is linearly dependent then we can express $(7,3,c)$ as linear combination of the $(2,3,1),(1,-1,2)$. Let $k_1,k_2,k_3 \in \FF$ be such that 
+    If the list $(2,3,1),(1,-1,2),(7,3,c)$ is linearly dependent then we can express $(7,3,c)$ as a linear combination of the $(2,3,1)$ and $(1,-1,2)$, as $(2,3,1),(1,-1,2)$ is linearly independent. Let $k_1,k_2,k_3 \in \FF$ be such that 
     \[ k_1(2,3,1)+k_2(1,-1,2)=k_3(7,3,c) \]
     Adding and equating gives us,
     \begin{align}
@@ -81,14 +81,14 @@
     Therefore, we get 
     \[ 2k_3 + 2 \cdot 3 k_3 - ck_3 = 0 \]
     \[ \Rightarrow k_3(8-c)=0 \]
-    Notice that $k_3 \neq 0$, as if it were to be zero then $k_1=k_2=0$ which is impossible due to our assumption that the list is 
+    Notice that $k_3 \neq 0$, since if it were to be zero then $k_1=k_2=0$ which is impossible due to our assumption that the list is 
     linearly dependent. Therefore, $c=8$.
 
     The other direction is fairly easy and I will not be doing it.
 \end{solution}
 
 \begin{exercise}
-    Show that if we think $\CC$ as a vector space over $\RR$ then the list $1-i,1+i$ is linearly independent. 
+    Show that if we think of $\CC$ as a vector space over $\RR$ then the list $1-i,1+i$ is linearly independent. 
 \end{exercise}
 
 \begin{solution}
@@ -98,7 +98,7 @@
 \end{solution}
 
 \begin{exercise}
-    Show that if we think $\CC$ as a vector space over $\CC$ then the list $1-i,1+i$ is linearly dependent.
+    Show that if we think of $\CC$ as a vector space over $\CC$ then the list $1-i,1+i$ is linearly dependent.
 \end{exercise}
 
 \begin{solution}
@@ -118,7 +118,7 @@
     Let $a,b,c,d \in \FF$ such that 
     \begin{align*}
         a(v_1-v_2)+b(v_2-v_3)+c(v_3-v_4) + dv_4 &= 0 \\
-        \implies av_1 + (b-a)v_2 + (c-b) v_3 + (d-c)v_4 &= 0 \\
+        \implies av_1 + (b-a)v_2 + (c-b) v_3 + (d-c)v_4 &= 0
     \end{align*}
     Since $v_1,v_2,v_3,v_4$ are linearly independent, we have $a=b-a=c-b=d-c=0$ which implies $a=b=c=d=0$.
 \end{solution}
@@ -135,7 +135,7 @@
         a_1(5v_1-4v_2)+a_2v_2+\ldots+a_mv_m &= 0 \\
         \implies 5a_1v_1+(a_2-4a_1)v_2 + a_3 v_3 + \ldots + a_m v_m &= 0
     \end{align*}
-    Since $v_1,v_2,\ldots,v_m$ is linearly independent, we have
+    Since $v_1,v_2,\ldots,v_m$ is a linearly independent list, we have
     \[ 5a_1=0, a_2-4a_1=0, a_3=0, \ldots, a_m = 0 \]
     \[ \implies a_1=a_2=a_3=\ldots=a_m=0 \]
 \end{solution}
@@ -158,13 +158,13 @@
 \end{exercise}
 
 \begin{solution}
-    The statement is false. Let $V= \FF^2$ and take two list of vectors, $(1,0),(0,9)$ and $(0,-3),(-3,0)$. Notice that these two are 
-    linearly independent. Therefore, adding them gives $(1,-3),(-3,9)$. Since $(-3,9)$ can be scaled down to $(1,-3)$ 
+    The statement is false. Let $V= \FF^2$ and take two lists of vectors, $(1,0),(0,9)$ and $(0,-3),(-3,0)$. Notice that these two are 
+    linearly independent. Adding them gives $(1,-3),(-3,9)$. Since $(-3,9)$ can be scaled down to $(1,-3)$ 
     by multiplying $(-3,9)$ by $-1/3$ we can say that the new list of vector is linearly dependent.
 \end{solution}
 
 \begin{exercise}
-    Suppose $v_1,\ldots,v_m$ is linearly independent in $V$ and $w \in V$. Prove that of $v_1+w,\ldots,v_m+w$ is linearly dependent,
+    Suppose $v_1,\ldots,v_m$ is linearly independent in $V$ and $w \in V$. Prove that if $v_1+w,\ldots,v_m+w$ is linearly dependent,
     then $w \in \Span(v_1,\ldots,v_m)$.
 \end{exercise}
 
@@ -172,7 +172,7 @@
     If $v_1+w,\ldots,v_m+w$ is linearly dependent then there exist $a_1,\ldots,a_m \in \FF$ not all zero such that 
     \[ \sum a_i(v_i + w) = 0 \]
     \[ \Rightarrow -\sum a_i v_i = w \sum a_i \]
-    Notice that $S=\sum a_i \neq 0$, as if it were to be zero then $a_i = 0$ for all $1 \le i \le m$ due to our assumption. Therefore, we get
+    Notice that $S=\sum a_i \neq 0$, since if it were to be zero then $a_i = 0$ for all $1 \le i \le m$ due to our assumption. Therefore, we get
     \[ -\sum  \frac{a_i}{S} v_i = w \]
     Thus, $w \in \Span(v_1,\ldots,v_m)$.
 \end{solution}
@@ -183,12 +183,12 @@
 \end{exercise}
 
 \begin{solution}
-    Suppose $v_1,\ldots,v_m,w$ is linearly independent and for contrary assume that $w \in \Span(v_1,\ldots,v_m)$. Then,
+    Suppose $v_1,\ldots,v_m,w$ is linearly independent and assume to the contrary that $w \in \Span(v_1,\ldots,v_m)$. Then,
     \[ w = a_1v_1 + \ldots + a_m v_m  \]
     \[ \Rightarrow \sum a_i v_i - w = 0 \]
     which contradicts the fact that $v_1,\ldots,v_m,w$ is linearly independent.
 
-    Suppose $w \notin \Span(v_1,\ldots,v_m)$ and for contrary assume that $v_1,\ldots,v_m,w$ is linearly dependent. Then, by \cref{lem: linear dependence lemma} there exists a vector $v'$ in the list $v_1,\ldots,v_m,w$ such that it can be written as linear combination of
+    Suppose $w \notin \Span(v_1,\ldots,v_m)$ and for contrary assume that $v_1,\ldots,v_m,w$ is linearly dependent. Then, by \cref{lem: linear dependence lemma} there exists a vector $v'$ in the list $v_1,\ldots,v_m,w$ such that it can be written as a linear combination of
     previous vectors. Notice $v' \neq v_i$ for $1 \le i \le m$, as it would violate our assumption that the list $v_1,\ldots,v_m$ is
     linearly independent. Thus, $v'=w$ which implies
     \[ w= \sum a_i v_i \in \Span(v_1,\ldots,v_m)\]
@@ -197,15 +197,9 @@
 
 \begin{exercise}
     Suppose $v_1,\ldots,v_m$ is a list of vectors in $V$. For $k \in \set{1,\ldots,m}$ let 
-    \[ w_k = v_1 + \cdots + v_m \]
+    \[ w_k = v_1 + \cdots + v_k \]
     Show that the list $v_1,\ldots,v_m$ is linearly independent if and only if the list $w_1,\ldots,w_m$ is linearly independent.
 \end{exercise}
-
-\begin{solution}
-    Suppose $v_1,\ldots,v_m$ is a list of vectors in $V$. For $k \in \{1,2,\ldots,m\}$, let 
-    \[ w_k = v_1 + \ldots + v_k \] 
-    Show that $v_1,\ldots,v_m$ is linearly independent if and only if $w_1,\ldots,w_m$ is linearly independent.
-\end{solution}
 
 \begin{solution}
     Suppose $v_1,\ldots,v_m$ is linearly independent then let $a_1,\ldots,a_m \in \FF$ such that
@@ -223,3 +217,78 @@
     \end{align*}
     This forces $a_i = 0$ for every $1 \le i \le m$.
 \end{solution}
+
+\begin{exercise}
+    Explain why there does not exist a list of six polynomials that is linearly independent in $\PP_4(\FF)$.
+\end{exercise}
+
+\begin{solution}
+    Suppose $P_0,\ldots,P_5$ is a list of polynomials such that they are linearly independent. We know that 
+    \[ \Span(1,z,z^2,z^3,z^4)= \PP_4(\FF) \]
+    Thus, via \cref{thm: independent list <= span} we have $6 \le 5$.
+\end{solution}
+
+\begin{exercise}
+    Explain why no list of four polynomials spans $\PP_4(\FF)$.
+\end{exercise}
+
+\begin{solution}
+    Similar argument as above. Use the linearly independent list $1,z,z^2,z^3,z^4$.
+\end{solution}
+
+\begin{exercise}
+    \label{ex:2.17}
+    Prove that $V$ is infinite-dimensional if and only if there is a sequence $v_1,v_2,\ldots$ of vectors in $V$ such that 
+    $v_1,\ldots,v_m$ is linearly independent for all $m \ge 1$.
+\end{exercise}
+
+\begin{solution}
+    Suppose there exists a sequence of vectors $v_1,v_2,\ldots$ such that $v_1,\ldots,v_m$ is linearly independent for all $m \ge 1$, and
+    assume to the contrary that $V$ is finite-dimensional. Then, via \cref{thm: independent list <= span} we have $m \le n$, where $n$ is the length of the $\Span$. Since $m$ is unbounded we have a contradiction.
+
+    Suppose $V$ is infinite-dimensional then choose a non-zero vector $v_1$. If $V=\Span(v_1)$ then we have a contradiction. If 
+    $V \neq \Span(v_1)$ then choose $v_2 \in V$ such that $v_2 \notin \Span(v_1)$. We are essentially repeating the argument shown in 
+    \cref{thm: finite-dimensional vector spaces have finite-dimensional subspaces} but this time the process doesn't stop and consequently we create a sequence of vectors such that at every step it is linearly independent.
+\end{solution}
+
+\begin{exercise}
+    Prove that $\FF^\infty$ is infinite-dimensional.
+\end{exercise}
+
+\begin{solution}
+    Let $v_k = (0,\ldots,0,\underbrace{1}_{k^{\text{th}}},0,\ldots)$. For every $\ell$, the list of vectors $v_1,\ldots,v_\ell$ is linearly independent as
+    \[ \sum a_i v_i = 0 \Rightarrow (a_1,a_2,\ldots,a_\ell,0,0,\ldots)=0 \]
+    \[ \Rightarrow a_1=a_2=\ldots=a_\ell=0 \]
+    Thus, using the previous exercise's result we arrive at our conclusion.
+\end{solution}
+
+\begin{exercise}
+    Prove that the real vector space of all continuous real-valued functions on the interval $[0,1]$ is infinite-dimensional.
+\end{exercise}
+
+
+\begin{solution}
+    Consider the list of functions $f_0,f_1,\ldots$, where
+    \[ f_k(x)=x^k \qquad \text{for all } k\geq 0. \]
+    Notice that each $f_k$ is continuous on $[0,1]$. We will show that this list is linearly independent.
+    Let $a_0,\ldots,a_m \in \FF$ such that,
+    \[ a_0f_0+a_1f_1+\cdots+a_mf_m=0. \]
+    This means that,
+    \[ a_0+a_1x+\cdots+a_mx^m=0 \]
+    for every $x\in[0,1]$.
+    Notice that the polynomial on the left has infinitely many roots. Thus, it must be the zero polynomial, which implies that
+    \[ a_0=a_1=\cdots=a_m=0. \]
+    Hence, the list $f_0,f_1,\ldots$ is linearly independent. Therefore, the real vector space of all continuous real-valued functions on $[0,1]$ is infinite-dimensional via \Cref{ex:2.17}.
+\end{solution}
+
+
+\begin{exercise}
+    Suppose $p_0,p_1,\ldots,p_m$ are polynomials in $\PP_m(\FF)$ such that $p_k(2)=0$ for each $0 \le k \le m$. Prove that $p_0,p_1,\ldots,p_m$
+    is not linearly independent in $\PP_m(\FF)$.
+\end{exercise}
+
+\begin{solution}
+    Suppose on the contrary that $p_0,\ldots,p_m$ is linearly independent. Notice that, $\Span(p_0,\ldots,p_m) \neq \PP_m(\FF)$, since if it where to be, every polynomial in $\PP_m(\FF)$ would have $2$ as a root, which is absurd. Thus, take $p_{m+1} \in V$ such that $p_{m+1} \notin \Span(p_0,\ldots,p_m)$. The new list of vectors $p_0,\ldots,p_{m+1}$ is linearly independent, thus using
+    \cref{thm: independent list <= span} we get $m+2 \le m+1$.
+\end{solution}
+
