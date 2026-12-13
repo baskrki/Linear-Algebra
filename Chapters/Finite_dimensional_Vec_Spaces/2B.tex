@@ -79,3 +79,106 @@
 
     Since $V = U + W$ and $U \cap W = \set{0}$, we conclude that $V = U \oplus W$.
 \end{proof}
+
+\begin{theorem}
+    \label{thm: two bases have the same length}
+    Any two basis of a finite-dimensional vector space have the same length.
+\end{theorem}
+
+\begin{proof}
+    Let $v_1,\ldots,v_m$ and $w_1,\ldots,w_n$ be bases of $V$. The first list is linearly independent
+    and the second spans $V$, so $m \le n$ by
+    \cref{thm: independent list <= span}.
+    Swapping the roles of the two lists gives $n \le m$. Hence $m = n$.
+\end{proof}
+
+\begin{definition}
+    The \defn{dimension} of a finite-dimensional vector space $V$ is length of any basis of the vector space. It is denoted by $\dim V$.
+\end{definition}
+
+\begin{theorem}
+    \label{thm: dim U <= dim V}
+    If $V$ is a finite-dimensional vector space and $U$ is a subspace of $V$ then $\dim U \le \dim V$.
+\end{theorem}
+
+\begin{proof}
+    By \cref{thm: finite-dimensional vector spaces have finite-dimensional subspaces}, $U$ is
+    finite-dimensional, so $\dim U$ makes sense. Take a basis $u_1,\ldots,u_m$ of $U$ and a basis
+    $w_1,\ldots,w_n$ of $V$, so $\dim U = m$ and $\dim V = n$. The list $u_1,\ldots,u_m$ is
+    linearly independent in $V$ and $w_1,\ldots,w_n$ spans $V$, so
+    \cref{thm: independent list <= span} gives $m \le n$.
+\end{proof}
+
+\begin{theorem}
+    \label{thm: linearly independent list of right length is a basis}
+    Suppose $V$ is finite-dimensional. Then every linearly independent list of vectors in $V$ of length $\dim V$ is a basis of $V$.
+\end{theorem}
+
+\begin{proof}
+    Let $v_1,\ldots,v_n$ be a linearly independent list in $V$ with $n = \dim V$. By
+    \cref{thm:linearly independent list can be extended to basis} it can be extended to a basis of $V$.
+    Every basis of $V$ has length $\dim V = n$, so no vectors were added, i.e.\ $v_1,\ldots,v_n$ is
+    already a basis of $V$.
+\end{proof}
+
+\begin{theorem}
+    \label{thm: dim U = dim V => U = V}
+    Suppose $V$ is finite-dimensional vector space and $U$ a subspace of $V$, such that $\dim U = \dim V$. Then $U=V$.
+\end{theorem}
+
+\begin{proof}
+    By \cref{thm: finite-dimensional vector spaces have finite-dimensional subspaces}, $U$ is
+    finite-dimensional. Take a basis $u_1,\ldots,u_n$ of $U$, where $n = \dim U = \dim V$. This is a
+    linearly independent list in $V$ of length $\dim V$, so by
+    \cref{thm: linearly independent list of right length is a basis} it is a basis of $V$. Hence
+    \[ V = \Span(u_1,\ldots,u_n) = U. \]
+\end{proof}
+
+\begin{theorem}
+    \label{thm: spanning list of right length is a basis}
+    Suppose $V$ is a finite-dimensional vector space. Then every spanning list of $V$ of length $\dim V$ is a basis of $V$.
+\end{theorem}
+
+\begin{proof}
+    Let $v_1,\ldots,v_n$ be a list spanning $V$ with $n = \dim V$. By
+    \cref{thm:spanning list can be reduced to basis} it can be reduced to a basis of $V$. This basis
+    has length $\dim V = n$, so no vectors were removed, i.e.\ $v_1,\ldots,v_n$ is already a basis of $V$.
+\end{proof}
+
+\begin{theorem}
+    \label{thm: dimension of sum of subspaces}
+    If $V_1$ and $V_2$ are subspaces of finite-dimensional vector space $V$ then, 
+    \[ \dim (V_1 + V_2) = \dim V_1 +  \dim V_2 - \dim (V_1 \cap V_2) \]
+\end{theorem}
+
+\begin{proof}
+    By \cref{thm: finite-dimensional vector spaces have finite-dimensional subspaces}, the subspaces
+    $V_1$, $V_2$ and $V_1 \cap V_2$ are finite-dimensional. Take a basis $u_1,\ldots,u_m$ of
+    $V_1 \cap V_2$ (\cref{thm:corollary}). This list is linearly independent in $V_1$, so we can
+    extend it to a basis $u_1,\ldots,u_m,v_1,\ldots,v_p$ of $V_1$
+    (\cref{thm:linearly independent list can be extended to basis}). We do the same for $V_2$ and
+    get a basis $u_1,\ldots,u_m,w_1,\ldots,w_q$ of $V_2$. So
+    \[ \dim(V_1 \cap V_2) = m, \qquad \dim V_1 = m+p, \qquad \dim V_2 = m+q. \]
+    We claim that the list
+    \[ u_1,\ldots,u_m,v_1,\ldots,v_p,w_1,\ldots,w_q \]
+    is a basis of $V_1 + V_2$. If this is true, then
+    \[ \dim(V_1+V_2) = m+p+q = (m+p)+(m+q)-m = \dim V_1+\dim V_2-\dim(V_1 \cap V_2), \]
+    and we are done.
+
+    First, the list spans $V_1+V_2$. Take any element of $V_1+V_2$. It is of the form $x+y$ with $x \in V_1$
+    and $y \in V_2$. We can write $x$ with the $u$'s and $v$'s, and $y$ with the $u$'s and $w$'s,
+    so $x+y$ is a linear combination of the list.
+
+    Next, the list is linearly independent. Suppose
+    \[ a_1u_1+\cdots+a_mu_m+b_1v_1+\cdots+b_pv_p+c_1w_1+\cdots+c_qw_q = 0. \]
+    Then
+    \[ c_1w_1+\cdots+c_qw_q = -a_1u_1-\cdots-a_mu_m-b_1v_1-\cdots-b_pv_p. \]
+    The left side is in $V_2$ and the right side is in $V_1$, so this vector is in $V_1 \cap V_2$.
+    So we can write it with the $u$'s:
+    \[ c_1w_1+\cdots+c_qw_q = d_1u_1+\cdots+d_mu_m. \]
+    Then $d_1u_1+\cdots+d_mu_m-c_1w_1-\cdots-c_qw_q = 0$. The list $u_1,\ldots,u_m,w_1,\ldots,w_q$
+    is a basis of $V_2$, so all the $c$'s are $0$. Now the first equation becomes
+    \[ a_1u_1+\cdots+a_mu_m+b_1v_1+\cdots+b_pv_p = 0. \]
+    This list is a basis of $V_1$, so all the $a$'s and $b$'s are $0$. So the list is linearly
+    independent, and it is a basis of $V_1+V_2$.
+\end{proof}
