@@ -53,3 +53,29 @@
     Suppose $V$ is finite-dimensional and $U$ is a subspace of V. Then there is a
     subspace $W$ of $V$ such that $V = U \oplus W$ .
 \end{theorem}
+
+\begin{proof}
+    Since $V$ is finite-dimensional, so is its subspace $U$. By \cref{thm:corollary}, $U$ has a
+    basis $u_1,\ldots,u_m$. This list is linearly independent in $V$, so by
+    \cref{thm:linearly independent list can be extended to basis} it can be extended to a basis
+    \[ u_1,\ldots,u_m,w_1,\ldots,w_n \]
+    of $V$. Let $W = \Span(w_1,\ldots,w_n)$, a subspace of $V$. We show that $V = U \oplus W$
+    by showing that $V = U + W$ and $U \cap W = \set{0}$.
+
+    First, let $v \in V$. Since the list above spans $V$, there are scalars
+    $a_1,\ldots,a_m,b_1,\ldots,b_n$ such that
+    \[ v = a_1u_1+\cdots+a_mu_m + b_1w_1+\cdots+b_nw_n. \]
+    Here $u = a_1u_1+\cdots+a_mu_m$ lies in $U$ and $w = b_1w_1+\cdots+b_nw_n$ lies in $W$, so
+    $v = u + w \in U + W$. Since $U + W \subseteq V$ is clear, $V = U + W$.
+
+    Next, let $v \in U \cap W$. Since $v \in U = \Span(u_1,\ldots,u_m)$ and
+    $v \in W = \Span(w_1,\ldots,w_n)$, there are scalars $a_i, b_j$ such that
+    \[ v = a_1u_1+\cdots+a_mu_m = b_1w_1+\cdots+b_nw_n. \]
+    Subtracting gives
+    \[ a_1u_1+\cdots+a_mu_m - b_1w_1-\cdots-b_nw_n = 0. \]
+    The list $u_1,\ldots,u_m,w_1,\ldots,w_n$ is a basis, so it is linearly independent and every
+    coefficient above is $0$. In particular $a_1=\cdots=a_m=0$, so $v=0$.
+    Hence $U \cap W = \set{0}$.
+
+    Since $V = U + W$ and $U \cap W = \set{0}$, we conclude that $V = U \oplus W$.
+\end{proof}
