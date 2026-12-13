@@ -1,1 +1,55 @@
 \subsection{Bases \& Dimensions}
+
+\begin{definition}
+    \label{defn:basis}
+    A list of vectors in $V$ is called \defn{basis} if it is linearly independent and spans $V$. 
+\end{definition}
+
+\begin{theorem}
+    \label{thm:spanning list can be  reduced to basis}
+    Every spanning list in a vector space can be reduced to a basis of the vector space.
+\end{theorem}
+
+\begin{proof}
+    Let $B_1$ be a finite spanning list of $V$. We construct lists $B_1, B_2, \dots$, each
+    obtained from the previous one by deleting a vector, such that every $B_k$ spans $V$.
+
+    At step $k$, if $B_k$ is linearly independent then we stop. If not, apply
+    \cref{lem: linear dependence lemma} to remove one of the vectors, giving a list $B_{k+1}$
+    that is one vector shorter and, by the lemma, still spans $V$.
+
+    The lengths strictly decrease and the empty list is linearly independent, so this process
+    terminates at some $B_j$. This $B_j$ is linearly independent and spans $V$, so it is a basis
+    of $V$, and it was obtained from $B_1$ by deleting vectors.
+\end{proof}
+
+\begin{corollary}
+    \label{thm:corollary}
+    Every finite-dimensional vector space $V$ has a basis.
+\end{corollary}
+
+\begin{proof}
+    If $V$ is finite-dimensional then $\exists v_1,\ldots,v_m$ such that 
+    \[ \Span(v_1,\ldots,v_m) = V \]
+    Our previous result (\cref{thm:spanning list can be reduced to basis}) tells us that it has a basis.
+\end{proof}
+
+\begin{theorem}
+    \label{thm:linearly independent list can be  extended to basis}
+    Every linearly independent list of vectors in a finite-dimensional vector space
+    can be extended to a basis of the vector space.
+\end{theorem}
+
+\begin{proof}
+    Take a linearly independent list of vectors $v_1,\ldots,v_m$ in a finite-dimensional vector space $V$. Let $w_1,\ldots,w_n$ span the 
+    the vector space $V$. The new list of vectors
+    \[ v_1,\ldots,v_m,w_1,\ldots,w_n \]
+    also spans $V$ and by using the same process as \cref{thm:spanning list can be reduced to basis} it can be reduced to a basis
+    (None of the $v$'s get deleted as they are linearly independent). 
+\end{proof}
+
+\begin{theorem}
+    \label{thm: every subspace of vector space is part of a direct sum equal to vector space}
+    Suppose $V$ is finite-dimensional and $U$ is a subspace of V. Then there is a
+    subspace $W$ of $V$ such that $V = U \oplus W$ .
+\end{theorem}
